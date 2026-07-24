@@ -8,4 +8,12 @@ I'm a high school student interested in an internship to boost my resume.
 
 -Part of a student team that developed Klarity, an app that reduces social media addiction and gained full funding from the Call to Action program in Dulwich College Singapore. 
 
-Reach me at: mrliukyle@gmail.com
+## Currently looking for
+
+-Summer 2027 internships
+
+-Hands on experience
+
+## Contact me
+
+Email: mrliukyle@gmail.com
