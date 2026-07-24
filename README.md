@@ -1,6 +1,6 @@
 # Hi, I'm Kyle 👋
 
-High school student interested in an internship
+I'm a high school student interested in an internship to boost my resume.
 
 ## Featured Projects
 
